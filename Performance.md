@@ -4,10 +4,9 @@ Test date: 3/12/2020
 
 ### X86 platform:
 
-| CPU：      | Intel(R) Core(TM) i7-7700 CPU @ 3.60GHz                      |
-| ---------- | ------------------------------------------------------------ |
-| OS：       | ubuntu 18.04                                                 |
-| compiler： | gcc version 7.4.0 (Ubuntu 7.4.0-1ubuntu1~18.04.1),  flag: O3 |
+ CPU：Intel(R) Core(TM) i7-7700 CPU @ 3.60GHz                      
+ OS ：ubuntu 18.04                                                 
+ Compiler：gcc version 7.4.0 (Ubuntu 7.4.0-1ubuntu1~18.04.1),  flag: O3 
 
 **performance comparison:**
 
@@ -26,10 +25,9 @@ Test date: 3/12/2020
 
 ### ARMV7 Cortex-M7:
 
-| Board    | nucleo_f767zi  (ARMV7 Cortex-M7)                             |
-| -------- | ------------------------------------------------------------ |
-| OS       | Zephyr                                                       |
-| Compiler | arm-zephyr-eabi-gcc (crosstool-NG 1.24.0.37-3f461da-dirty) 9.2.0, Os |
+Board:    nucleo_f767zi  (ARMV7 Cortex-M7)                             
+OS   :    Zephyr                                                     
+Compiler: arm-zephyr-eabi-gcc (crosstool-NG 1.24.0.37-3f461da-dirty) 9.2.0, Os 
 
 **performance comparison:**
 
@@ -43,7 +41,8 @@ Test date: 3/12/2020
 
 # Memory consumption
 
-**workload**:  CoreMark                         **measurement tool:**  valgrind/massif
+**workload**:  CoreMark                         
+**measurement tool:**  valgrind/massif
 
 | WASM interpreter | Peak memory usage |
 | ---------------- | ----------------- |
