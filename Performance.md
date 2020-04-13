@@ -1,6 +1,6 @@
 # Performance and memory
 
-Test date: 3/12/2020
+Test date: 4/13/2020
 
 ### X86 platform:
 
@@ -12,9 +12,9 @@ Test date: 3/12/2020
 
 | workload | wamr-aot / wasm3 | wasm3 / wamr-interpreter | wamr-aot / GCC(O3) | wamr interpreters (fast/classic) |
 | -------- | ---------------- | ------------------------ | ------------------ | -------------------------------- |
-| matrix   | 8.5              | 1.05                     | 0.34               | 2.1                              |
-| gimli    | 8.4              | 1.03                     | 0.77               | 2.7                              |
-| CoreMark | 5.9              | 1.28                     | 0.49               | 2.5                              |
+| matrix   | 7.8              | 1.12                     | 0.33               | 2.3                              |
+| gimli    | 9.3              | 1.03                     | 0.87               | 2.7                              |
+| CoreMark | 6.0              | 1.33                     | 0.52               | 2.5                              |
 
 **Note**： 
 
@@ -54,11 +54,13 @@ Compiler: arm-zephyr-eabi-gcc (crosstool-NG 1.24.0.37-3f461da-dirty) 9.2.0, Os
 
 # WASM application binary size
 
+Compilation option: -Os
+
 | **Workload** | **GCC compiled native binary** (KB) | **Wasm bytecode** (KB) | **iwasm-aot** module (KB)** |
 | ------------ | ----------------------------------- | ---------------------- | --------------------------- |
-| coremark     | 23120                               | 10542                  | 32108                       |
-| base64       | 10224                               | 6284                   | 7440                        |
-| gimli        | 10224                               | 905                    | 3204                        |
+| coremark     | 23120                               | 10479                  | 24496                       |
+| base64       | 10224                               | 6284                   | 7236                        |
+| gimli        | 10224                               | 905                    | 2240                        |
 
 
 
