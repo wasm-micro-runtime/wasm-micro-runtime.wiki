@@ -1,26 +1,25 @@
 # Performance and memory
 
-Test date: 4/13/2020
+Test date: 9/1/2020
 
-### X86 platform:
+### X86-64 platform:
 
- CPU：Intel(R) Core(TM) i7-7700 CPU @ 3.60GHz                      
- OS ：ubuntu 18.04                                                 
- Compiler：gcc version 7.4.0 (Ubuntu 7.4.0-1ubuntu1~18.04.1),  flag: O3 
+ CPU：Intel(R) Core(TM) i7-7700 CPU @ 3.60GHz                             
+ OS ：ubuntu 18.04 64-bit                             
+ Compiler：gcc version 7.5.0 (Ubuntu 7.5.0-3ubuntu1~18.04),  flag: O3 
 
 **performance comparison:**
 
 | workload | wamr-aot / wasm3 | wasm3 / wamr-interpreter | wamr-aot / GCC(O3) | wamr interpreters (fast/classic) |
 | -------- | ---------------- | ------------------------ | ------------------ | -------------------------------- |
-| matrix   | 7.8              | 1.12                     | 0.33               | 2.3                              |
-| gimli    | 9.3              | 1.03                     | 0.87               | 2.7                              |
-| CoreMark | 6.0              | 1.33                     | 0.52               | 2.5                              |
+| matrix   | 22.02            | 1.23                     | 0.68               | 2.47                             |
+| gimli    | 9.94             | 1.07                     | 0.94               | 2.08                             |
+| CoreMark | 8.79             | 1.32                     | 0.79               | 2.52                             |
 
 **Note**： 
 
 - WAMR provides two interpreters - the **fast**  version for advanced performance and and the **classic** version smaller footprint respectively.
 - Workload `CoreMark` is measured by its reported scores, and other workloads `matrix` and `gimli` are measured by the execution time. 
-
 
 
 ### ARMV7 Cortex-M7:
@@ -33,10 +32,9 @@ Compiler: arm-zephyr-eabi-gcc (crosstool-NG 1.24.0.37-3f461da-dirty) 9.2.0, Os
 
 | workload | wamr-aot/wasm3 | wasm3/wamr-interpreter | wamr interpreters (fast/classic) |
 | -------- | -------------- | ---------------------- | -------------------------------- |
-| matrix   | 24.3           | 1.09                   | 1.75                             |
-| gimli    | 20.8           | 1.08                   | 2.06                             |
-| seqhash  | 10.2           | 1.15                   | 1.46                             |
-
+| matrix   | 30.17          | 1.06                   | 1.65                             |
+| gimli    | 19.13          | 1.11                   | 2.03                             |
+| seqhash  | 21.12          | 1.15                   | 1.34                             |
 
 
 # Memory consumption
@@ -46,10 +44,9 @@ Compiler: arm-zephyr-eabi-gcc (crosstool-NG 1.24.0.37-3f461da-dirty) 9.2.0, Os
 
 | WASM interpreter | Peak memory usage |
 | ---------------- | ----------------- |
-| WAMR classic     | 288KB             |
-| WAMR fast        | 363KB             |
-| wasm3            | 522KB             |
-
+| WAMR classic     | 365KB             |
+| WAMR fast        | 485KB             |
+| wasm3            | 514KB             |
 
 
 # WASM application binary size
@@ -58,9 +55,9 @@ Compilation option: -Os
 
 | **Workload** | **GCC compiled native binary** (KB) | **Wasm bytecode** (KB) | **iwasm-aot** module (KB)** |
 | ------------ | ----------------------------------- | ---------------------- | --------------------------- |
-| coremark     | 23120                               | 10479                  | 24496                       |
-| base64       | 10224                               | 6284                   | 7236                        |
-| gimli        | 10224                               | 905                    | 2240                        |
+| coremark     | 23120                               | 10457                  | 17348                       |
+| base64       | 8792                                | 1026                   | 1840                        |
+| gimli        | 8640                                | 498                    | 1080                        |
 
 
 
