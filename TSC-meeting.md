@@ -1,9 +1,12 @@
 # 2021-07-30
 ## Agenda
 - PTSC Chair election
+- Nominate [no1wudi](https://github.com/no1wudi) from Xiaomi Corp to TSC member
 - PTSC Meeting cadence and time discussion
 - Communication setup (Zulip，TSC email address，blogs)
+- Approving code commit practice
 - Open 
+
 ## Meeting time and bridge
 Location/Local Time/Time Zone/UTC Offset
 - Beijing (Chna - Beijing),	 Friday July 30, 2021 at 8:00:00 am,	CST,	UTC+8 hours
