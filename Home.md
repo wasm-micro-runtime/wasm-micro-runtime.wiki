@@ -4,22 +4,13 @@
 
 ### Community news and events
 
-**2020-09-08: Ant Group joins WAMR development**: We are so excited to announce that the [Ant Group](https://www.antgroup.com/en) has joined the WAMR community development! In the past a few months, they have contributed many very valuable features and enhancements, including:
+**2021-07-05: WAMR project technical steering committee**: We are very excited to announce that WAMR project technical steering committee has formally formed under the governance of [PTSC charter](https://github.com/bytecodealliance/wasm-micro-runtime/blob/main/TSC_Charter.md). The initial [PTSC members](https://github.com/bytecodealliance/wasm-micro-runtime#project-technical-steering-committee) came from Intel and Ant Group. 
 
-- WAMR interpreter and AoT for Windows platforms
-- c-api for Windows platform
-- wasm runtime API for calling wasm function with typed and variant-length parameters 
-- Post MVP feature - Tail call
-- name section support
-- utf8 check
+[Previous news..](../Events)
 
-We are also glad to have a new maintainer **@qinxk-inter** who is from Ant Trust-Native Technology team.  The WAMR community has been growing very fast and this is a great milestone for the WAMR community. We are looking for more contributors, no matter in either regular or random base. Please join us!
+### Project technical steering committee meeting
 
-
-
-[Previous news..]()
-
-
+[TSC meeting notes](../TSC-meeting)
 
 ### Performance and memory usage
 
@@ -30,7 +21,6 @@ WAMR is designed for small footprint but yet with amazing performance.  [Check i
 ### Technical document
 
 Upcoming..
-
 
 
 ### Development plan and roadmap
