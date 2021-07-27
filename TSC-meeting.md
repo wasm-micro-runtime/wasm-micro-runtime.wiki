@@ -13,5 +13,5 @@ Portland (USA - Oregon),	                 Thursday July 29, 2021 at 5:00:00 pm, 
 
 Corresponding UTC (GMT),	                 Friday July 30, 2021 at 00:00:00	
 
-Please send email to xin.wang@intel.com for the **bridge** info. 	 
+This meeting is open to everyone who is interested. Please send email to xin.wang@intel.com for the **bridge** info. 	 
 
