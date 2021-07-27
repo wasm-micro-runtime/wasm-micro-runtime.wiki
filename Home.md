@@ -14,16 +14,14 @@
 
 ### Performance and memory usage
 
-WAMR is designed for small footprint but yet with amazing performance.  [Check it out now!](Performance).
-
-
-
-### Technical document
-
-Upcoming..
+WAMR is designed for small footprint but yet with amazing performance.  [Check it out now!](Performance)
 
 
 ### Development plan and roadmap
+
+Check out the [roadmap](Roadmap).
+
+### Technical document
 
 Upcoming..
 
