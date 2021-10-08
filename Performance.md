@@ -53,11 +53,11 @@ Compiler: arm-zephyr-eabi-gcc (crosstool-NG 1.24.0.37-3f461da-dirty) 9.2.0, Os
 
 Compilation option: -Os
 
-| **Workload** | **GCC compiled native binary** (KB) | **Wasm bytecode** (KB) | **iwasm-aot** module (KB)** |
-| ------------ | ----------------------------------- | ---------------------- | --------------------------- |
-| coremark     | 23120                               | 10457                  | 17348                       |
-| base64       | 8792                                | 1026                   | 1840                        |
-| gimli        | 8640                                | 498                    | 1080                        |
+| **Workload** | **GCC compiled native binary** (Bytes) | **Wasm bytecode** (Bytes) | **iwasm-aot module** (Bytes)   |
+| ------------ | -------------------------------------- | ------------------------- | ------------------------------ |
+| coremark     | 23120                                  | 10457                     | 17348                          |
+| base64       | 8792                                   | 1026                      | 1840                           |
+| gimli        | 8640                                   | 498                       | 1080                           |
 
 
 
