@@ -2,7 +2,7 @@
 # WAMR TSC Meeting 2022/12/1
 
 **Attendees：**
-- Wang, Xin (Intel)# ## 
+- Wang, Xin (Intel)
 - Huang, Wenyong (Intel)
 - Xu, Jun1 (Intel)
 - He, Liang (Intel)
