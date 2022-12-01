@@ -2,7 +2,7 @@
 # WAMR TSC Meeting 2022/12/1
 
 **Attendees：**
-- Wang, Xin (Intel)
+- Wang, Xin (Intel)# ## 
 - Huang, Wenyong (Intel)
 - Xu, Jun1 (Intel)
 - He, Liang (Intel)
@@ -15,18 +15,18 @@
 - Ermler, Rene (Siemens)
 
 
-**Self-introduction**
 
 ## Topic collection
+Self-introduction
 
 Xin (Intel)
 - Intel team 2023 focus
     - performance
     - GC support
-    - Componenet model
+    - Component model
     - Developer tooling (emcc advisor, TS2Wasm..)
-    - Trusted Execution Environement(TEE) like SGX/TDX use cases
-- Discuss TSC meeting cadance
+    - Trusted Execution Environment(TEE) like SGX/TDX use cases
+- Discuss TSC meeting cadence
     - start with monthly, and adjust if needed.
 
 Marcin(Amazon):
@@ -38,12 +38,12 @@ Marcin(Amazon):
 
 
 Wenyong (Intel):
-- When to release the next version, what is the version number, whether to merge Multi-tier JIT in this version or to merge it in next version? For example, release 1.1.2 and then merge Multi-tier JIT, or merge Multi-tier JIT and release 1.2.0 directly?
+- When to release the next version, what is the version number, and whether to merge Multi-tier JIT in this version or to merge it in next version? For example, release 1.1.2 and then merge Multi-tier JIT, or merge Multi-tier JIT and release 1.2.0 directly?
 - Can each company share its roadmap? e.g. Source debugger enhancements, integration of perf tool and so on..
 
 Dongsheng (Sony):
-- introduce who we are(in 20221118_newsweek.pdf), and present something(in SSS-Agenda-for-WAMR-TSC.pdf) for our concerns and roadmap.
-    - Marcin: the rencent WASI talk about accessing HW.
+- introduce who we are(in 20221118_newsweek.pdf), and present [SSS-Agenda-for-WAMR-TSC.pdf](https://github.com/bytecodealliance/wasm-micro-runtime/files/10131342/SSS-Agenda-for-WAMR-TSC.pdf) for our concerns and roadmap.
+    - Marcin: the recent WASI talk about accessing HW.
 
 
 Yamt (Midokura):
@@ -55,9 +55,9 @@ Thomas and Rene (Siemens):
 
 Thomas (Siemens) and Jun (Intel):
 - Debugging support for multiple threads
-    - runtime launch multiple wasm app instance in multiple threads, and launch multiple lldb to debug each of the wasm instance ---- this is OK
+    - runtime launch multiple wasm app instances in multiple threads, and launch multiple lldb to debug each of the wasm instances ---- this is OK
     - runtime launch one wasm app instance, this app use pthread API to spawn several child-threads, and launch one lldb to debug the multithread wasm app ---- this will not work for now
-    - The main problem is that current lldb doesn't hold thread id for every spawned instance, it will always use the same thread id to get stack frame information, so the debugger will display wrong data
+    - The main problem is that the current lldb doesn't hold the thread id for every spawned instance, it will always use the same thread id to get stack frame information, so the debugger will display the wrong data
 
 # 2021-07-30
 ## Agenda
