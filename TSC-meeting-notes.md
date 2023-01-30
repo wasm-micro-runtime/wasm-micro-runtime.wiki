@@ -1,4 +1,63 @@
-# 2022-12-01
+# WAMR TSC Meeting 2022-01-17
+
+**Attendees：**
+- Xu, Jun1/He, Liang/Wang, Xin/Huang, Wenyong (Intel)
+- Kolny, Marcin (Amazon)
+- Takashi Yamamoto (Midokura)
+- huang, Qi/Xiao Xiang (Xiaomi)
+- Yan, Dongsheng (Sony)
+- Trenner, Thomas/Ermler, Rene (Siemens)
+- Yao Zhongxiao (ByteDance)
+
+### WAMR community 2022 achievements:
+- Fast JIT
+- Fast JIT to LLVM JIT tier up
+- GC early proposal on the interpreter (broken now)
+- Enhanced source debugger & VSCode extension
+- Bindings for Python and Go
+- SGX remote attestation, IPFS (Intel protected file system)
+- Socket API, wasi-nn, wasi-thread (WIP)
+- Nuttx system support for x86, riscv, xtensa, arm
+- Improved AoT solution for esp32
+- Envoy proxy new architecture support
+
+### The 2023 roadmap:
+- Continue the performance improvement
+- GC latest proposal on interpreter and JIT 
+- Support exception feature 
+- Fast JIT SIMD support
+- TypeScript to WebAssembly PoC
+- Component model (TBD)
+- Wanted 
+    - Debugging support for multi-threading
+
+## 3rd party performance evaluation and usability improvement 
+- WAMR leads the most benchmarks in Frank Dennis's report: https://00f.net/2023/01/04/webassembly-benchmark-2023/
+- Good feedback for usability improvement:
+    - Many compilation options
+    - Many components in one repo (iwasm vm-core, IDE integration, an “application framework library”, remote management, an SDK)
+    - Many tuning parameters, memory profiling as an example
+- Improvements in progress
+    - Gitbook
+    - Website and usage blogs
+    - Binary release
+    - Enhancing the execution mode selection for instances (https://github.com/bytecodealliance/wasm-micro-runtime/issues/1842)
+- More improvement ideas
+    - split the repo and move some components out 
+         - Be careful, open an issue to collect community feedback
+    - Improving repo documents, Gitbook and Website, and more content. Marcin can help. Jun to connect Marcin on this.
+    - Enhancing compilation experience, maybe some mega policy for a combination of flags
+- Marcin Kolny: 
+    - Walkthrough internal Intel process for validating the release - we briefly discussed it in the next meeting - could somebody from Intel walk us through the testing methodology, so we can discuss if some of the things could be moved to public and possibly off-load Intel's team?
+Jun Xu will present the current quality infrastructure and process
+    - Bugfix process
+- dongsheng.yan: In some cases for IoT devices, the app heap memory is not enough, the high memory can enlarge the heap size that app can use if the platform could support it. Noticed that the wamr can support an external memory allocator, of which high memory can be one. However, the high memory is a valuable and scant resource that would be mapped only when the app is loaded and unmapped after use, thus at the key point of the program running lifetime, the system should call some hook functions to do some work like memory mapping/unmapping. we hope wamr can support such kind of hook functions like onStart, onStop before and after the app running, from where the embedder can do something affecting the system like a high memory map.
+
+
+
+
+
+
 # WAMR TSC Meeting 2022/12/1
 
 **Attendees：**
