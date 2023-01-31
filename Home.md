@@ -8,7 +8,7 @@
 [Previous news..](Events)
 
 ### Project technical steering committee meeting
-
+- 2023-01-17 TSC meeting: [notes](https://github.com/bytecodealliance/wasm-micro-runtime/wiki/TSC-meeting-notes#wamr-tsc-meeting-2022-01-17)
 - 2022-12-01 TSC meeting： [notes](TSC-meeting-notes#2022-12-01)
 
 - [more..](TSC-meeting)
