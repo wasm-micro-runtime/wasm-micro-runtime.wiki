@@ -25,11 +25,15 @@
 - Continue the performance improvement
 - GC latest proposal on interpreter and JIT 
 - Support exception feature 
+    - https://github.com/bytecodealliance/wasm-micro-runtime/issues/1884
 - Fast JIT SIMD support
 - TypeScript to WebAssembly PoC
 - Component model (TBD)
 - Wanted 
     - Debugging support for multi-threading
+- Open
+    - Fast JIT support on ARM? Not yet, call helps from the community.
+    - Siemens plans to publish the benchmark for WebAssembly. 
 
 ## 3rd party performance evaluation and usability improvement 
 - WAMR leads the most benchmarks in Frank Dennis's report: https://00f.net/2023/01/04/webassembly-benchmark-2023/
@@ -38,21 +42,23 @@
     - Many components in one repo (iwasm vm-core, IDE integration, an “application framework library”, remote management, an SDK)
     - Many tuning parameters, memory profiling as an example
 - Improvements in progress
-    - Gitbook
-    - Website and usage blogs
-    - Binary release
+    - [Gitbook](https://wamr.gitbook.io/document/)
+    - [Blog Website](https://bytecodealliance.github.io/wamr.dev/) with usages and events
+    - WAMR Binary release
     - Enhancing the execution mode selection for instances (https://github.com/bytecodealliance/wasm-micro-runtime/issues/1842)
 - More improvement ideas
     - split the repo and move some components out 
          - Be careful, open an issue to collect community feedback
     - Improving repo documents, Gitbook and Website, and more content. Marcin can help. Jun to connect Marcin on this.
     - Enhancing compilation experience, maybe some mega policy for a combination of flags
+### Discussions
 - Marcin Kolny: 
     - Walkthrough internal Intel process for validating the release - we briefly discussed it in the next meeting - could somebody from Intel walk us through the testing methodology, so we can discuss if some of the things could be moved to public and possibly off-load Intel's team?
-Jun Xu will present the current quality infrastructure and process
-    - Bugfix process
-- dongsheng.yan: In some cases for IoT devices, the app heap memory is not enough, the high memory can enlarge the heap size that app can use if the platform could support it. Noticed that the wamr can support an external memory allocator, of which high memory can be one. However, the high memory is a valuable and scant resource that would be mapped only when the app is loaded and unmapped after use, thus at the key point of the program running lifetime, the system should call some hook functions to do some work like memory mapping/unmapping. we hope wamr can support such kind of hook functions like onStart, onStop before and after the app running, from where the embedder can do something affecting the system like a high memory map.
-
+        - Jun Xu will present the WAMR current [quality infrastructure and process](https://bytecodealliance.github.io/wamr.dev/blog/wamr-quality-validation-pipeline/)
+           - Marcin:What can be moved to the public? Can provide some quality indicators in the github? Like coverage. 
+    - Bugfix process: How to help easily watch the bug type issues? Maybe use a label
+- Dongsheng Yan: In some cases for IoT devices, the app heap memory is not enough, the high memory can enlarge the heap size that app can use if the platform could support it. Noticed that the wamr can support an external memory allocator, of which high memory can be one. However, the high memory is a valuable and scant resource that would be mapped only when the app is loaded and unmapped after use, thus at the key point of the program running lifetime, the system should call some hook functions to do some work like memory mapping/unmapping. we hope wamr can support such kind of hook functions like onStart, onStop before and after the app running, from where the embedder can do something affecting the system like a high memory map.
+    - To follow up offline
 
 
 
