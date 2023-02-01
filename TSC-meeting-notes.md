@@ -1,4 +1,4 @@
-# WAMR TSC Meeting 2022-01-17
+# WAMR TSC Meeting 2023-01-17
 
 **Attendees：**
 - Xu, Jun1/He, Liang/Wang, Xin/Huang, Wenyong (Intel)
