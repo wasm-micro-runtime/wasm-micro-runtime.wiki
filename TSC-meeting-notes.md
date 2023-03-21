@@ -34,16 +34,16 @@ Attendees:
 ## Exception handling status (Chris)
 - WebAssembly set exceptions don't look like C++ or Java. Exceptions are different, but when you throw an exception, you throw a list of parameters and that's what's specified in the tag.
 - The current API structure uses exception to mean runtime exception. Some potential for confusion and the naming and how we call things, but, at least, for the initial version we wanna focus on making sure we get the bytecode with the exception supported
-- When you rethrow an exception, you rethrow with a relative marker. So in the specifications and there is a potential that could be wrong and the same with delegates. So we would mark those as and check that those are valid and if they're not then that would be essentially a bad bad operand to an instruction and we would report it with this string that we returned from runtime get an exception
+- When you rethrow an exception, you rethrow with a relative marker. So in the specifications and there is a potential that could be wrong and the same with delegates. So we would mark those as and check that those are valid and if they're not then that would be essentially a bad operand to an instruction and we would report it with this string that we returned from runtime get an exception
 - Error information can be passed in a variable list length and type list of arguments 
 ## GPIO/SPI WASI API
 - https://github.com/WebAssembly/meetings/blob/main/wasi/2023/WASI-03-09.md
 - Emiel Van Severen: 
-    - Make application platform agnostic. Maybe limilar with how Android app uses manifest to fit different devices.
-    - what kind of requirements we want to define in in components? So these are the initial points I went to work on. Create a mail loop for offline discussion.
-    - Idea comes from the embedded world within rust. Different hardware abstraction layers for different underlying underlying architectures. And my idea is basically to have different or to create on the native level different halls which implement these interfaces
+    - Make application platform agnostic. Maybe similar to how the Android app uses the manifest to fit different devices.
+    - what kind of requirements do we want to define in components? So these are the initial points I went to work on. Create a mail loop for offline discussion.
+    - Idea comes from the embedded world within rust. Different hardware abstraction layers for different underlying architectures. And my idea is basically to have different or to create on the native level different halls which implement these interfaces
     
-- Jun Xu: Intel sharing - GPIO API in an internal product
+- Jun Xu: Intel sharing - GPIO API in an internal product, [Peripheral interface in WebAssembly.pptx](https://github.com/bytecodealliance/wasm-micro-runtime/files/11024716/Peripheral.interface.in.WebAssembly.pptx)
     - we have some internal product that uses Zephyr, a Realtime OS. and there is a requirement that the applications running inside the Wasm runtime need to access the peripherals like GPI, GPI and timers.
 
 ## TS2Wasm status (Not talked due to time constraints)
