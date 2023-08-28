@@ -1,3 +1,23 @@
+# WAMR TSC Meeting 2023-08-29 9:00 AM (UTC)
+## Agenda:
+This time we will be focused on the topic of moving WASI to component model: https://github.com/WebAssembly/WASI/pull/549
+
+## Microsoft Teams meeting
+Join on your computer, mobile app or room device  
+[Click here to join the meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_OTJmY2E4YzgtMTU4My00YzA0LTgzY2ItNTMzNWU1ZGE2ODY4%40thread.v2/0?context=%7b%22Tid%22%3a%2246c98d88-e344-4ed4-8496-4ed7712e255d%22%2c%22Oid%22%3a%22de5fe87c-0211-4d1e-a72b-3f57084d94fd%22%7d)  
+Meeting ID: 245 285 970 671   
+Passcode: ZAYEig  
+[Download Teams](https://www.microsoft.com/en-us/microsoft-teams/download-app) | [Join on the web](https://www.microsoft.com/microsoft-teams/join-a-meeting)
+call in (audio only)  
+[+86 10 5697 1340,,954938523#](tel:+861056971340,,954938523#)   China, 北京 (Beijing)
+Phone Conference ID: 954 938 523#
+
+[Find a local number](https://dialin.teams.microsoft.com/d195d438-2daa-420e-b9ea-da26f9d1d6d5?id=954938523) | [Reset PIN](https://dialin.teams.microsoft.com/usp/pstnconferencing)
+
+[Learn More](https://aka.ms/JoinTeamsMeeting) | [Meeting options](https://teams.microsoft.com/meetingOptions/?organizerId=de5fe87c-0211-4d1e-a72b-3f57084d94fd&tenantId=46c98d88-e344-4ed4-8496-4ed7712e255d&threadId=19_meeting_OTJmY2E4YzgtMTU4My00YzA0LTgzY2ItNTMzNWU1ZGE2ODY4@thread.v2&messageId=0&language=en-US)
+
+________________________________________________________________________________
+
 # WAMR TSC Meeting 2023-03-21
 
 Attendees:
